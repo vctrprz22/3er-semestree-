@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Horarios</title>
+</head>
+<body>
+
+    <h1>Registro de Horarios</h1>
+
+    <form action="HorarioControlado" method="post">
+
+        <input type="hidden" name="accion" value="crear">
+
+        Horario:
+        <input type="number" name="horario" required>
+        <br><br>
+
+        Nombre Curso:
+        <input type="text" name="nombreCurso" required>
+        <br><br>
+
+        Hora Inicio:
+        <input type="text" name="horaInicio" maxlength="5" required>
+        <br><br>
+
+        Hora Fin:
+        <input type="text" name="horaFin" maxlength="5" required>
+        <br><br>
+
+        Salon:
+        <input type="text" name="salon" maxlength="10" required>
+        <br><br>
+
+        Dia Semana:
+        <input type="text" name="diaSemana" maxlength="1" required>
+        <br><br>
+
+        <input type="submit" value="Guardar">
+
+    </form>
+
+    <br><br>
+
+    <a href="HorarioControlado">
+        Mostrar Tabla Hash
+    </a>
+
+</body>
+</html>
